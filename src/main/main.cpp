@@ -9,6 +9,8 @@
 #include <ArduinoWebsockets.h>
 using namespace websockets;
 
+//智慧语音助手
+
 #define key 0
 #define ADC 32
 #define led3 2
@@ -24,9 +26,6 @@ const char *wifiData[][2] = {
 String APPID = "4df617ef";
 String APIKey = "f0cf379ca893e52a2b4756bf875c1aa2";
 String APISecret = "YTM4ZWUxNzUxMjNkMzFjYmFmYzM0Y2M5";
-
-
-
 
 bool ledstatus = true;
 bool startPlay = false;
