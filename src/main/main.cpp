@@ -10,6 +10,7 @@
 using namespace websockets;
 
 //智慧语音助手
+// 2024-06-01
 
 #define key 0
 #define ADC 32
